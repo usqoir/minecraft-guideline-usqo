@@ -1,0 +1,405 @@
+{
+ "intro": "Urutan ini saran, bukan aturan. Disusun dari yang paling ringan (bisa dilawan dengan armor iron/diamond) sampai yang paling berat. Centang bos yang sudah kalah; centangnya tersimpan di browser ini.",
+ "stages": [
+  {
+   "title": "Tahap 1: Pemanasan di Overworld",
+   "note": "Cukup armor iron atau diamond, perisai, busur, dan makanan. Cari dengan Explorer's Compass.",
+   "goals": [
+    {
+     "e": "mowziesmobs:ferrous_wroughtnaut",
+     "tip": "Dari depan dia kebal. Hindari ayunan kapaknya, lalu pukul punggungnya saat dia kehilangan keseimbangan.",
+     "s": [
+      "mowziesmobs:wrought_chamber"
+     ]
+    },
+    {
+     "e": "block_factorys_bosses:yeti",
+     "s": [
+      "block_factorys_bosses:yeti_hideout"
+     ]
+    },
+    {
+     "e": "graveyard:lich",
+     "s": [
+      "graveyard:lich_prison"
+     ]
+    },
+    {
+     "e": "friendsandfoes:iceologer",
+     "s": [
+      "friendsandfoes:iceologer_cabin"
+     ]
+    },
+    {
+     "e": "friendsandfoes:illusioner",
+     "s": [
+      "friendsandfoes:illusioner_shack",
+      "friendsandfoes:illusioner_training_grounds"
+     ]
+    },
+    {
+     "e": "minecraft:elder_guardian",
+     "where": "Ocean Monument (laut dalam)",
+     "tip": "Bawa susu untuk menghapus efek Mining Fatigue, atau potion Water Breathing.",
+     "s": [
+      "minecraft:monument"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 2: Twilight Forest awal",
+   "note": "Dimensi Twilight Forest punya urutan bos sendiri. Bos berikutnya baru bisa dilawan setelah yang sebelumnya kalah.",
+   "goals": [
+    {
+     "e": "twilightforest:naga",
+     "s": [
+      "twilightforest:naga_courtyard"
+     ]
+    },
+    {
+     "e": "twilightforest:lich",
+     "s": [
+      "twilightforest:lich_tower"
+     ]
+    },
+    {
+     "e": "twilightforest:minoshroom",
+     "s": [
+      "twilightforest:labyrinth"
+     ]
+    },
+    {
+     "e": "twilightforest:hydra",
+     "s": [
+      "twilightforest:hydra_lair"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 3: Bos besar Overworld",
+   "note": "Mulai butuh armor diamond penuh dengan enchant, golden apple, dan potion.",
+   "goals": [
+    {
+     "e": "bosses_of_mass_destruction:lich",
+     "s": [
+      "bosses_of_mass_destruction:lich_tower"
+     ]
+    },
+    {
+     "e": "mowziesmobs:frostmaw",
+     "s": [
+      "mowziesmobs:frostmaw_spawn"
+     ]
+    },
+    {
+     "e": "mowziesmobs:umvuthi",
+     "s": [
+      "mowziesmobs:umvuthana_grove"
+     ]
+    },
+    {
+     "e": "mowziesmobs:sculptor",
+     "s": [
+      "mowziesmobs:monastery"
+     ]
+    },
+    {
+     "e": "bosses_of_mass_destruction:void_blossom",
+     "s": [
+      "bosses_of_mass_destruction:void_blossom"
+     ]
+    },
+    {
+     "e": "block_factorys_bosses:sandworm",
+     "s": [
+      "block_factorys_bosses:sandworm_nest"
+     ]
+    },
+    {
+     "e": "block_factorys_bosses:kraken",
+     "s": [
+      "block_factorys_bosses:kraken_ship"
+     ]
+    },
+    {
+     "e": "legendary_monsters:overgrown_colossus",
+     "s": [
+      "legendary_monsters:mossy_temple"
+     ]
+    },
+    {
+     "e": "legendary_monsters:frostbitten_golem",
+     "s": [
+      "legendary_monsters:frostbitten_temple"
+     ]
+    },
+    {
+     "e": "legendary_monsters:skeletosaurus",
+     "s": [
+      "legendary_monsters:skeletosaurus_nest"
+     ]
+    },
+    {
+     "e": "legendary_monsters:cloud_golem",
+     "s": [
+      "legendary_monsters:cloudy_temple"
+     ]
+    },
+    {
+     "e": "legendary_monsters:ancient_guardian",
+     "s": [
+      "legendary_monsters:ancient_stronghold"
+     ]
+    },
+    {
+     "e": "legendary_monsters:posessed_paladin",
+     "s": [
+      "legendary_monsters:collapsed_kingdom"
+     ]
+    },
+    {
+     "e": "legendary_monsters:dune_sentinel",
+     "s": [
+      "legendary_monsters:ruined_pyramid"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 4: The Aether",
+   "note": "Dimensi langit. Tiga dungeon dengan tingkat kesulitan naik: perunggu, perak, emas.",
+   "goals": [
+    {
+     "e": "aether:slider",
+     "s": [
+      "aether:bronze_dungeon"
+     ]
+    },
+    {
+     "e": "aether:valkyrie_queen",
+     "s": [
+      "aether:silver_dungeon"
+     ]
+    },
+    {
+     "e": "aether:sun_spirit",
+     "s": [
+      "aether:gold_dungeon"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 5: Nether",
+   "note": "Bawa potion Fire Resistance. Netherite sangat membantu mulai dari sini.",
+   "goals": [
+    {
+     "e": "minecraft:wither",
+     "where": "Dipanggil sendiri: 4 soul sand berbentuk T + 3 wither skeleton skull",
+     "tip": "Lawan di bawah tanah atau jauh dari rumah, ledakannya merusak bangunan."
+    },
+    {
+     "e": "cataclysm:netherite_monstrosity",
+     "s": [
+      "cataclysm:soul_black_smith"
+     ]
+    },
+    {
+     "e": "cataclysm:ignis",
+     "s": [
+      "cataclysm:burning_arena"
+     ]
+    },
+    {
+     "e": "bosses_of_mass_destruction:gauntlet",
+     "s": [
+      "bosses_of_mass_destruction:gauntlet_arena"
+     ]
+    },
+    {
+     "e": "legendary_monsters:lava_eater",
+     "s": [
+      "legendary_monsters:lava_eater_spawn"
+     ]
+    },
+    {
+     "e": "legendary_monsters:warped_fungussus",
+     "s": [
+      "legendary_monsters:warped_fungussus_nest"
+     ]
+    },
+    {
+     "e": "block_factorys_bosses:infernal_dragon",
+     "s": [
+      "block_factorys_bosses:dragon_tower"
+     ]
+    },
+    {
+     "e": "block_factorys_bosses:underworld_knight",
+     "s": [
+      "block_factorys_bosses:underworld_arena"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 6: Twilight Forest lanjut",
+   "goals": [
+    {
+     "e": "twilightforest:knight_phantom",
+     "s": [
+      "twilightforest:knight_stronghold"
+     ]
+    },
+    {
+     "e": "twilightforest:ur_ghast",
+     "s": [
+      "twilightforest:dark_tower"
+     ]
+    },
+    {
+     "e": "twilightforest:alpha_yeti",
+     "s": [
+      "twilightforest:yeti_cave"
+     ]
+    },
+    {
+     "e": "twilightforest:snow_queen",
+     "s": [
+      "twilightforest:aurora_palace"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 7: Bos berat Cataclysm & bawah tanah",
+   "note": "Bos-bos L_Ender's Cataclysm termasuk yang paling kuat di pack ini.",
+   "goals": [
+    {
+     "e": "cataclysm:the_harbinger",
+     "s": [
+      "cataclysm:ancient_factory"
+     ]
+    },
+    {
+     "e": "cataclysm:ancient_remnant",
+     "s": [
+      "cataclysm:cursed_pyramid"
+     ]
+    },
+    {
+     "e": "cataclysm:maledictus",
+     "s": [
+      "cataclysm:frosted_prison"
+     ]
+    },
+    {
+     "e": "cataclysm:the_leviathan",
+     "tip": "Dia kebal di luar air. Siapkan potion Water Breathing dan senjata yang enak dipakai di air.",
+     "s": [
+      "cataclysm:sunken_city"
+     ]
+    },
+    {
+     "e": "cataclysm:scylla",
+     "s": [
+      "cataclysm:acropolis"
+     ]
+    },
+    {
+     "e": "minecraft:warden",
+     "where": "Ancient City (Deep Dark)",
+     "tip": "Lebih aman dihindari: jalan jongkok dan jangan memicu sculk shrieker. Kalau mau dilawan, pakai busur dari jauh.",
+     "s": [
+      "minecraft:ancient_city"
+     ]
+    },
+    {
+     "e": "undergarden:forgotten_guardian",
+     "s": [
+      "undergarden:catacombs"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tahap 8: The End & Eternal Starlight",
+   "goals": [
+    {
+     "e": "cataclysm:ender_guardian",
+     "s": [
+      "cataclysm:ruined_citadel"
+     ]
+    },
+    {
+     "e": "bosses_of_mass_destruction:obsidilith",
+     "s": [
+      "bosses_of_mass_destruction:obsidilith_arena"
+     ]
+    },
+    {
+     "e": "legendary_monsters:endersent",
+     "s": [
+      "legendary_monsters:ancient_tower_remains"
+     ]
+    },
+    {
+     "e": "eternal_starlight:the_gatekeeper"
+    },
+    {
+     "e": "eternal_starlight:starlight_golem",
+     "s": [
+      "eternal_starlight:golem_forge"
+     ]
+    },
+    {
+     "e": "eternal_starlight:lunar_monstrosity",
+     "s": [
+      "eternal_starlight:cursed_garden"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bonus: mini bos acak",
+   "note": "Mob kuat yang bisa muncul sendiri di dunia atau di bangunan tertentu. Kalau ketemu, sikat.",
+   "goals": [
+    {
+     "e": "born_in_chaos_v1:lord_pumpkinhead"
+    },
+    {
+     "e": "born_in_chaos_v1:supreme_bonescaller"
+    },
+    {
+     "e": "born_in_chaos_v1:lifestealer"
+    },
+    {
+     "e": "born_in_chaos_v1:krampus"
+    },
+    {
+     "e": "born_in_chaos_v1:sir_the_headless"
+    },
+    {
+     "e": "mutantmonsters:mutant_zombie"
+    },
+    {
+     "e": "mutantmonsters:mutant_skeleton"
+    },
+    {
+     "e": "mutantmonsters:mutant_creeper"
+    },
+    {
+     "e": "mutantmonsters:mutant_enderman"
+    },
+    {
+     "e": "friendsandfoes:wildfire",
+     "s": [
+      "friendsandfoes:citadel"
+     ]
+    }
+   ]
+  }
+ ]
+}
